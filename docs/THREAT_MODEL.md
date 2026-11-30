@@ -68,8 +68,9 @@ identities and resources are used.
 
 ## Verification and release gate
 
-`docs/A02-STATUS.md` records commands, results, environment, commit IDs, tool
-versions, and scanner limitations. Source and packaged tests must run with a
-verified OPA binary. Independent Terra review and owner acceptance are required
-before merge. Passing tests or scans are not a security certification. Revert
-the candidate branch to roll back; no deployment is included.
+Before using this prototype beyond its synthetic examples, run the unit and
+process-integration tests, review the dependency evidence, and repeat relevant
+security checks in the intended environment. Independent security review and
+bypass testing at the actual host enforcement point are required before any
+production use. Passing tests or scans are not a security certification. This
+repository contains no deployment configuration.
