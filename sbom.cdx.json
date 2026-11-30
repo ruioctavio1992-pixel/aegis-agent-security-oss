@@ -1,0 +1,26 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:ee690cba-b8c4-4bec-b0ae-60264e95ea01",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-11-15T16:30:52Z",
+    "component": {
+      "type": "application",
+      "name": "aegis-agent-security",
+      "version": "0.1.0-prototype"
+    }
+  },
+  "components": [
+    {
+      "type": "application",
+      "name": "open-policy-agent",
+      "version": "1.22.4",
+      "scope": "required",
+      "purl": "pkg:golang/github.com/open-policy-agent/opa@v1.22.4",
+      "licenses": [{"license": {"id": "Apache-2.0"}}],
+      "hashes": [{"alg": "SHA-256", "content": "35e3b352e715e80624ead6c89930d8585f6f7d94cdc409eb2a9fe36620dcccba"}],
+      "externalReferences": [{"type": "distribution", "url": "https://github.com/open-policy-agent/opa/releases/tag/v1.22.4"}]
+    }
+  ]
+}

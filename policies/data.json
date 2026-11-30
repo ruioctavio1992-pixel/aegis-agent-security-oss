@@ -1,0 +1,33 @@
+{
+  "aegis": {
+    "policy": {
+      "version": "synthetic-v1",
+      "rules": [
+        {
+          "principal": "synthetic-user",
+          "tenant": "synthetic-tenant",
+          "account": "synthetic-account",
+          "tool": "github-mock",
+          "method": "repository.metadata",
+          "resource_type": "repository",
+          "resource_id": "42",
+          "purpose": "synthetic-test",
+          "action": "read",
+          "effect": "allow"
+        },
+        {
+          "principal": "synthetic-user",
+          "tenant": "synthetic-tenant",
+          "account": "synthetic-account",
+          "tool": "github-mock",
+          "method": "repository.list",
+          "resource_type": "repository",
+          "resource_id": "42",
+          "purpose": "synthetic-test",
+          "action": "read",
+          "effect": "allow"
+        }
+      ]
+    }
+  }
+}
